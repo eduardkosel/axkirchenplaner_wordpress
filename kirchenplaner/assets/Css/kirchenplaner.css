@@ -1,0 +1,99 @@
+.kirchenplaner{
+    
+}
+
+.kirchenplaner .clickable-row{
+    cursor: pointer;
+}
+
+/*Datepicker / DayPicker Styles*/
+.kirchenplaner .uib-datepicker.well{
+    background-color: transparent;
+    border: 0px;
+    box-shadow: none;
+    padding: 0px;
+}
+
+.kirchenplaner .uib-datepicker .btn-group-sm>.btn, .uib-datepicker .btn-sm{
+    font-size: inherit;
+}
+
+.kirchenplaner .uib-datepicker .text-info {
+    color: inherit !important;
+}
+
+.kirchenplaner .uib-datepicker .btn-info.active,
+.kirchenplaner .uib-datepicker .btn-info:active,
+.kirchenplaner .uib-datepicker .open>.btn-info.dropdown-toggle{
+    background-color: #586c87;
+    border-color: #586c87;
+    color: #FFFFFF!important
+}
+
+.kirchenplaner .uib-daypicker > table{
+    margin: 0 auto;
+}
+
+/*Resultset Styles */
+.kirchenplaner .results{
+    min-height: 200px;
+}
+
+.kirchenplaner .results.empty{
+    min-height: 0px;
+}
+
+.kirchenplaner .page-item.active .page-link,
+.kirchenplaner .page-item.active .page-link:focus,
+.kirchenplaner .page-item.active .page-link:hover{
+    background-color: #586c87;
+    border-color: #586c87;
+}
+
+.kirchenplaner .page-link {
+    color: #586c87;
+}
+
+.kirchenplaner .spinner{
+    position: absolute;
+    font-size: 80px;
+    left: 50%;
+    top: 50%;
+    margin-left: -40px;
+    margin-top: -40px;
+    z-index: 2;
+}
+
+.kirchenplaner .result-list{
+    opacity: 1;
+    transition: 250ms linear all;
+}
+
+.kirchenplaner .loading{
+    opacity: 0.5;
+    transition: 250ms linear all;
+}
+
+/*Loading Animations for Spinner Icon */
+
+.kirchenplaner .fade-in-out {
+    transition: 100ms linear all;
+    opacity: 1;
+}
+
+.kirchenplaner .fade-in-out.ng-hide {
+    opacity: 0;
+}
+
+.kirchenplaner .uib-daypicker th,
+.kirchenplaner .uib-daypicker td{
+    padding: 0px !important;
+}
+
+.modal {
+    display: block;
+}
+
+[ng\:cloak], [ng-cloak], [data-ng-cloak], [x-ng-cloak], .ng-cloak, .x-ng-cloak {
+    display: none !important;
+}
