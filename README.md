@@ -2,9 +2,11 @@
 
 Zeigt Termine aus [portal.kirchenplaner.de](https://www.portal.kirchenplaner.de) über den Shortcode `[kirchenplaner id="1"]` an.
 
+**[Downloads und veröffentlichte Versionen auf der Releases-Seite](https://github.com/eduardkosel/axkirchenplaner_wordpress/releases)**
+
 ## Installation
 
-1. Das installierbare ZIP `kirchenplaner-1.0.4.zip` aus den GitHub-Releases herunterladen.
+1. Das installierbare ZIP `kirchenplaner-1.0.4.zip` von der [Releases-Seite](https://github.com/eduardkosel/axkirchenplaner_wordpress/releases) herunterladen.
 2. In WordPress unter **Plugins → Installieren → Plugin hochladen** installieren und aktivieren.
 3. Unter **Kirchenplaner → Einstellungen** API-Schlüssel und API-URL eintragen.
 4. Einen Kirchenplaner anlegen und seinen Shortcode in eine Seite einfügen.
